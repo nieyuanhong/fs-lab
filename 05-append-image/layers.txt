@@ -1,0 +1,4 @@
+Base: 2811431 B, 1944 regular files. Prefix unchanged.
+Appended: 1018 B for 437 B in 2 files.
+Verified both ranges and 1944 visible files after one external delete.
+32 files (42931 B): 43753 B as 32 images vs 15797 B as one image.
